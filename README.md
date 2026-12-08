@@ -1,2 +1,8 @@
 # sistema-inventario-tienda
-Sistema de inventario de Tienda en Java con POO, Swing y gestión en memoria.
+
+Sistema de Inventario para un Tienda:
+  - Uso de Java.
+  - Programación Orientada a Objetos.
+  - Uso de Interfaz Gráfica Swing.
+  - Arquitectura Multicapas.
+  - Uso de Base de Datos (Local y en la Nube)
