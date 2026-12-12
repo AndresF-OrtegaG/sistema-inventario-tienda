@@ -1,2 +1,6 @@
 # sistema-inventario-tienda
-Sistema de inventario de Tienda en Java con POO, Swing y gestión en memoria.
+Aqui va a estar alojada toda la lógica de programación del Sistema desarrollado.
+  - Archivos java
+  - pom.xml
+  - Archivos externos que se necesiten.
+  - Sentencias de SQL.
